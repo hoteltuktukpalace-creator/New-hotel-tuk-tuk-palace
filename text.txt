@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>न्यू होटल टुकटुक पैलेस - बुकिंग</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            margin: 0; padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #007BFF;
+            color: white;
+            padding: 20px 10px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .content {
+            max-width: 600px;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 0 10px #ccc;
+            padding: 15px 20px;
+            border-radius: 8px;
+        }
+        .room-list {
+            margin-top: 20px;
+        }
+        .room {
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+        }
+        .room:last-child {
+            border: none;
+        }
+        .room-type {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .contact {
+            margin: 30px 0 10px;
+            text-align: center;
+        }
+        .whatsapp-btn {
+            background-color: #25d366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 1.2em;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 7px #128c4a90;
+            transition: background-color 0.3s ease;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128c4a;
+        }
+        footer {
+            text-align: center;
+            color: #777;
+            font-size: 0.9em;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>न्यू होटल टुकटुक पैलेस</h1>
+        <p>आपके आराम के लिए 14 डीलक्स एसी रूम उपलब्ध</p>
+    </header>
+    <div class="content">
+        <p>न्यू होटल टुकटुक पैलेस में आपका हार्दिक स्वागत है। हमारे आधुनिक और आरामदायक डीलक्स एसी रूम आपको आरामदेह प्रवास का अनुभव देंगे। नीचे उपलब्ध कमरे देखें और बुकिंग के लिए सीधे व्हाट्सएप पर संपर्क करें।</p>
+
+        <div class="room-list">
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 1</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 2</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 3</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 4</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 5</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 6</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 7</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 8</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 9</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 10</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 11</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 12</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 13</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+            <div class="room">
+                <span class="room-type">डीलक्स एसी रूम 14</span><br/>
+                कीमत: ₹1000 प्रति रात<br/>
+                स्थिति: उपलब्ध
+            </div>
+        </div>
+
+        <div class="contact">
+            <a href="https://wa.me/919608811155" target="_blank" class="whatsapp-btn">व्हाट्सएप से बुक करें</a>
+            <p>फोन: +91 96088 11155</p>
+        </div>
+    </div>
+    <footer>
+        © 2025 न्यू होटल टुकटुक पैलेस, रांची
+    </footer>
+</body>
+</html>
